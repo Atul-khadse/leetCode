@@ -87,6 +87,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Atul-khadse/leetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Atul-khadse/leetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/Atul-khadse/leetCode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
+| [2262-total-appeal-of-a-string](https://github.com/Atul-khadse/leetCode/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Atul-khadse/leetCode/tree/master/2301-match-substring-after-replacement) |
 | [2325-decode-the-message](https://github.com/Atul-khadse/leetCode/tree/master/2325-decode-the-message) |
 | [2409-count-days-spent-together](https://github.com/Atul-khadse/leetCode/tree/master/2409-count-days-spent-together) |
@@ -288,6 +289,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Atul-khadse/leetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Atul-khadse/leetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2100-find-good-days-to-rob-the-bank](https://github.com/Atul-khadse/leetCode/tree/master/2100-find-good-days-to-rob-the-bank) |
+| [2262-total-appeal-of-a-string](https://github.com/Atul-khadse/leetCode/tree/master/2262-total-appeal-of-a-string) |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/Atul-khadse/leetCode/tree/master/2770-maximum-number-of-jumps-to-reach-the-last-index) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Atul-khadse/leetCode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Atul-khadse/leetCode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -568,6 +570,7 @@
 | [0706-design-hashmap](https://github.com/Atul-khadse/leetCode/tree/master/0706-design-hashmap) |
 | [1202-smallest-string-with-swaps](https://github.com/Atul-khadse/leetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Atul-khadse/leetCode/tree/master/1679-max-number-of-k-sum-pairs) |
+| [2262-total-appeal-of-a-string](https://github.com/Atul-khadse/leetCode/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Atul-khadse/leetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Atul-khadse/leetCode/tree/master/2301-match-substring-after-replacement) |
 | [2325-decode-the-message](https://github.com/Atul-khadse/leetCode/tree/master/2325-decode-the-message) |
