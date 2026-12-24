@@ -145,6 +145,7 @@
 | [0070-climbing-stairs](https://github.com/Atul-khadse/leetCode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Atul-khadse/leetCode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/Atul-khadse/leetCode/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/Atul-khadse/leetCode/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/Atul-khadse/leetCode/tree/master/0367-valid-perfect-square) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Atul-khadse/leetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Atul-khadse/leetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -735,4 +736,8 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Atul-khadse/leetCode/tree/master/1201-ugly-number-iii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Atul-khadse/leetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
