@@ -180,6 +180,7 @@
 | [0055-jump-game](https://github.com/Atul-khadse/leetCode/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/Atul-khadse/leetCode/tree/master/0066-plus-one) |
 | [0118-pascals-triangle](https://github.com/Atul-khadse/leetCode/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/Atul-khadse/leetCode/tree/master/0119-pascals-triangle-ii) |
 | [0130-surrounded-regions](https://github.com/Atul-khadse/leetCode/tree/master/0130-surrounded-regions) |
 | [0136-single-number](https://github.com/Atul-khadse/leetCode/tree/master/0136-single-number) |
 | [0139-word-break](https://github.com/Atul-khadse/leetCode/tree/master/0139-word-break) |
@@ -275,6 +276,7 @@
 | [0070-climbing-stairs](https://github.com/Atul-khadse/leetCode/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/Atul-khadse/leetCode/tree/master/0072-edit-distance) |
 | [0118-pascals-triangle](https://github.com/Atul-khadse/leetCode/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/Atul-khadse/leetCode/tree/master/0119-pascals-triangle-ii) |
 | [0139-word-break](https://github.com/Atul-khadse/leetCode/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/Atul-khadse/leetCode/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/Atul-khadse/leetCode/tree/master/0300-longest-increasing-subsequence) |
