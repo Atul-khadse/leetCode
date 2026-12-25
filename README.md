@@ -41,6 +41,7 @@
 | [0617-merge-two-binary-trees](https://github.com/Atul-khadse/leetCode/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Atul-khadse/leetCode/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Atul-khadse/leetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/Atul-khadse/leetCode/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/Atul-khadse/leetCode/tree/master/0733-flood-fill) |
 | [0965-univalued-binary-tree](https://github.com/Atul-khadse/leetCode/tree/master/0965-univalued-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/Atul-khadse/leetCode/tree/master/0993-cousins-in-binary-tree) |
@@ -150,6 +151,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Atul-khadse/leetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Atul-khadse/leetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/Atul-khadse/leetCode/tree/master/0486-predict-the-winner) |
+| [0672-bulb-switcher-ii](https://github.com/Atul-khadse/leetCode/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/Atul-khadse/leetCode/tree/master/0877-stone-game) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Atul-khadse/leetCode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1201-ugly-number-iii](https://github.com/Atul-khadse/leetCode/tree/master/1201-ugly-number-iii) |
@@ -330,6 +332,7 @@
 | [0617-merge-two-binary-trees](https://github.com/Atul-khadse/leetCode/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Atul-khadse/leetCode/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Atul-khadse/leetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/Atul-khadse/leetCode/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/Atul-khadse/leetCode/tree/master/0733-flood-fill) |
 | [0965-univalued-binary-tree](https://github.com/Atul-khadse/leetCode/tree/master/0965-univalued-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/Atul-khadse/leetCode/tree/master/0993-cousins-in-binary-tree) |
@@ -549,6 +552,7 @@
 | [0191-number-of-1-bits](https://github.com/Atul-khadse/leetCode/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/Atul-khadse/leetCode/tree/master/0231-power-of-two) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/Atul-khadse/leetCode/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
+| [0672-bulb-switcher-ii](https://github.com/Atul-khadse/leetCode/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Atul-khadse/leetCode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Atul-khadse/leetCode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Atul-khadse/leetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
