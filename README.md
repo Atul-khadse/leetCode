@@ -261,6 +261,7 @@
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Atul-khadse/leetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Atul-khadse/leetCode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Atul-khadse/leetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3842-toggle-light-bulbs](https://github.com/Atul-khadse/leetCode/tree/master/3842-toggle-light-bulbs) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Atul-khadse/leetCode/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3934-smallest-unique-subarray](https://github.com/Atul-khadse/leetCode/tree/master/3934-smallest-unique-subarray) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Atul-khadse/leetCode/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
@@ -497,6 +498,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Atul-khadse/leetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Atul-khadse/leetCode/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Atul-khadse/leetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/Atul-khadse/leetCode/tree/master/3842-toggle-light-bulbs) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Atul-khadse/leetCode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Design
 |  |
@@ -591,6 +593,7 @@
 | [3331-find-subtree-sizes-after-changes](https://github.com/Atul-khadse/leetCode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Atul-khadse/leetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Atul-khadse/leetCode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
+| [3842-toggle-light-bulbs](https://github.com/Atul-khadse/leetCode/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/Atul-khadse/leetCode/tree/master/3934-smallest-unique-subarray) |
 ## Counting
 |  |
@@ -706,6 +709,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/Atul-khadse/leetCode/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Atul-khadse/leetCode/tree/master/3360-stone-removal-game) |
 | [3813-vowel-consonant-score](https://github.com/Atul-khadse/leetCode/tree/master/3813-vowel-consonant-score) |
+| [3842-toggle-light-bulbs](https://github.com/Atul-khadse/leetCode/tree/master/3842-toggle-light-bulbs) |
 ## Quickselect
 |  |
 | ------- |
