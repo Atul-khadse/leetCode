@@ -476,6 +476,7 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Atul-khadse/leetCode/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/Atul-khadse/leetCode/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/Atul-khadse/leetCode/tree/master/0300-longest-increasing-subsequence) |
 | [0367-valid-perfect-square](https://github.com/Atul-khadse/leetCode/tree/master/0367-valid-perfect-square) |
 | [0704-binary-search](https://github.com/Atul-khadse/leetCode/tree/master/0704-binary-search) |
@@ -768,4 +769,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Atul-khadse/leetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Atul-khadse/leetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
